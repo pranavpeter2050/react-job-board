@@ -18,3 +18,7 @@ If you are developing a production application, we recommend using TypeScript wi
 ## Crash Course Links / Utilities
 
 - Install ES7+ React/Redux/React-Native snippets and use "**rafce**" (reactArrowFunctionExportComponent)
+
+## Adding Tailwind CSS
+
+Follow Tailwind CSS documentation to install using Vite, [here](https://tailwindcss.com/docs/installation/using-vite).
