@@ -1,16 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  /* Your custom CSS variables */
+  /* Custom CSS variables */
   --font-sans: "Roboto", sans-serif;
 
-  /* Referencing the CSS variable in the theme configuration */
-  fontFamily: {
-    sans: 'var(--font-sans)',
-  };
-  
-  /* Add your custom column definitions here */
-  gridTemplateColumns: {
-    '70/30': '70% 28%',
-  };
+}
+
+@utility grid-cols-70/30 {
+  grid-template-columns: 70% 28%;
 }
