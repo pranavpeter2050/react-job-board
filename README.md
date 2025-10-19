@@ -88,3 +88,7 @@ Some other things worth checking out for data-fetching in Reacct is:
 - React 19, use-hook; Check out React 19n video by Traversy Media
 
 These are apparently, relatively easier to use to achieve data-fetching in React.
+
+## Building the Job Details page
+
+We'll be using a **data-loader** from the `react-router` instead of making `useEffect` with API call.
