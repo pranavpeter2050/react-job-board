@@ -29,3 +29,24 @@ Earlier `npm i react-router-dom`, now `npmi react-router`. Official React router
 
 - [NPM Pacakge Details page](https://www.npmjs.com/package/react-router-dom)
 - [Github page](https://github.com/remix-run/react-router#readme)
+
+## Adding and using `json-server`
+
+Install `json-server` as a **Dev Depedency**.
+
+```bash
+npm i -D json-server
+```
+
+Define script in `package.json`
+
+```json
+"scripts": {
+  // ... other scripts
+  "server": "json-server --watch src/jobs.json --port 8000"
+},
+```
+
+Now run `npm run server` and the json server should start at port 8000.
+
+- [NPM Prackage Details page](https://www.npmjs.com/package/json-server)
