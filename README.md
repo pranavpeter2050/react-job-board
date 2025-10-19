@@ -92,3 +92,7 @@ These are apparently, relatively easier to use to achieve data-fetching in React
 ## Building the Job Details page
 
 We'll be using a **data-loader** from the `react-router` instead of making `useEffect` with API call.
+
+## Handling Forms in React
+
+There are multiple ways to handle this. The common way to do this would be to adding a state for every field in the form.
