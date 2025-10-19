@@ -80,3 +80,11 @@ In `vite.config.js` file under `server`, define `proxy` like:
 ```
 
 **TODO: Check "react-suspense". It allow to fetch data while rendering the UI. Currently, I am fetching the data after the UI is rendered.**
+
+Some other things worth checking out for data-fetching in Reacct is: 
+
+- React Query, Third party library
+- SWR
+- React 19, use-hook; Check out React 19n video by Traversy Media
+
+These are apparently, relatively easier to use to achieve data-fetching in React.
