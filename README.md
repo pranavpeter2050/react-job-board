@@ -22,3 +22,10 @@ If you are developing a production application, we recommend using TypeScript wi
 ## Adding Tailwind CSS
 
 Follow Tailwind CSS documentation to install using Vite, [here](https://tailwindcss.com/docs/installation/using-vite).
+
+## Adding React Router
+
+Earlier `npm i react-router-dom`, now `npmi react-router`. Official React router package. Read docs [here](https://reactrouter.com/start/data/installation)
+
+- [NPM Pacakge Details page](https://www.npmjs.com/package/react-router-dom)
+- [Github page](https://github.com/remix-run/react-router#readme)
