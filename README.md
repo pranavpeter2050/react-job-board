@@ -59,3 +59,24 @@ npm i react-spinners
 
 - [NPM Package Details page](https://www.npmjs.com/package/react-spinners)
 - [React Spinners by David Hu](https://www.davidhu.io/react-spinners/)
+
+## Defining proxy in Vite
+
+Proxy is used so that we don't have to define `http://localhost:8000` everywhere for our API backend (json-server). In a normal install using `create react`, we define proxy in the `package.json` file. In case of **Vite**, we need to define this in the **config** file.
+
+In `vite.config.js` file under `server`, define `proxy` like:
+
+```js
+  server: {
+    port: 3000,
+    proxy: {
+      '/api' : {
+        target: 'http://localhost:8000',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api/, '')
+      }
+    }
+  }
+```
+
+**TODO: Check "react-suspense". It allow to fetch data while rendering the UI. Currently, I am fetching the data after the UI is rendered.**
