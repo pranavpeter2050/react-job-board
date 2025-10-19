@@ -49,4 +49,13 @@ Define script in `package.json`
 
 Now run `npm run server` and the json server should start at port 8000.
 
-- [NPM Prackage Details page](https://www.npmjs.com/package/json-server)
+- [NPM Package Details page](https://www.npmjs.com/package/json-server)
+
+## React Spinner NPM package
+
+```bash
+npm i react-spinners
+```
+
+- [NPM Package Details page](https://www.npmjs.com/package/react-spinners)
+- [React Spinners by David Hu](https://www.davidhu.io/react-spinners/)
