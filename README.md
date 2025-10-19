@@ -97,3 +97,7 @@ We'll be using a **data-loader** from the `react-router` instead of making `useE
 
 There are multiple ways to handle this. The common way to do this would be to adding a state for every field in the form. 
 React 19, has a new way called **actions** to handle form submission. In this project we use `onSubmit` event listner.
+
+## React Toastify
+
+- [NPM Package Details page](https://www.npmjs.com/package/react-toastify)
